@@ -2,6 +2,10 @@
 
 All notable changes to this project will be documented in this file.
 
+## Unreleased
+
+- Assume roles through the STS endpoint of the configured region for opt-in regions, instead of always calling us-east-1 [#466](https://github.com/grafana/grafana-aws-sdk/issues/466)
+
 ## 1.5.8
 
 - Report async query errors as downstream when sqlds wraps a downstream error in a plugin error, the same as the sync path [#496](https://github.com/grafana/grafana-aws-sdk/pull/496)
